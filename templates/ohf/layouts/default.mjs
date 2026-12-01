@@ -5,7 +5,7 @@ export default function render({ meta, site, config, assets, width, height, fitT
 
   // Strip title suffix like " – Open Home Foundation"
   const cleanTitle = config.stripTitleSuffix
-    ? title.replace(/\s*[–|—\-]\s*[^–|—\-]+$/, "").trim()
+    ? title.replace(/\s+[–|—\-]\s+[^–|—\-]+$/, "").trim()
     : title;
 
   const isOg = width > height;
