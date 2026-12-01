@@ -101,8 +101,6 @@ export default function render({ meta, site, config, assets, width, height, fitT
                     // -2% letter spacing in figma
                     letterSpacing: "-0.016em",
                     maxWidth: "100%",
-                    overflow: "hidden",
-                    textOverflow: "ellipsis",
                   },
                   children: fittedTitle.text,
                 },
