@@ -1,6 +1,7 @@
 {
   "domain": [
     "music-assistant.io",
+    "beta.music-assistant.io",
     "/deploy-preview-\\d+--ohf-music-assistant\\.netlify\\.app/"
   ],
   "colors": {
